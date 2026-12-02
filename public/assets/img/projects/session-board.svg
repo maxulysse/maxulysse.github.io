@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="session-board">
+<style>
+@keyframes light { 0%, 38% { fill: #fbbf24; } 42%, 68% { fill: #4ade80; } 72%, 96% { fill: #57534e; } 100% { fill: #fbbf24; } }
+@keyframes waiting { 0%, 38% { opacity: 1; } 42%, 96% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes pulse { from { transform: scale(1); opacity: .9; } to { transform: scale(1.25); opacity: 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  .light { animation: light 7.5s infinite; }
+  .waiting { animation: waiting 7.5s infinite; }
+  .pulse { animation: pulse 1.5s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+}
+</style>
+<g class="waiting">
+  <circle cx="50" cy="50" r="42" fill="none" stroke="#fbbf24" stroke-width="3" opacity=".5"/>
+  <circle class="pulse" cx="50" cy="50" r="34" fill="none" stroke="#fbbf24" stroke-width="3"/>
+</g>
+<circle class="light" cx="50" cy="50" r="34" fill="#fbbf24"/>
+</svg>

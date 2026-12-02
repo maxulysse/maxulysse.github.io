@@ -14,6 +14,31 @@ export type Project = {
 
 const declaredProjects: Project[] = [
     {
+        id: "session-board",
+        name: "session-board",
+        description:
+            "A local browser view of Claude Code, opencode, Copilot CLI and Mistral Vibe sessions: which ones wait on you, which are working, and what ran recently.",
+        url: "https://pypi.org/project/session-board/",
+        github: "https://github.com/maxulysse/session-board",
+        logo: "/assets/img/projects/session-board.svg",
+        years: "2026–present",
+        role: "Developer and maintainer",
+        tags: ["tool", "ai-agents"],
+    },
+    {
+        id: "gh-recap",
+        name: "gh-recap",
+        description:
+            "A command-line tool that reports the GitHub activity of one or more users over a period, grouped by project, as Markdown and JSON.",
+        url: "https://crates.io/crates/gh-recap",
+        github: "https://github.com/maxulysse/gh-recap",
+        logo: "/assets/img/projects/gh-recap-light.svg",
+        logoDark: "/assets/img/projects/gh-recap-dark.svg",
+        years: "2026–present",
+        role: "Developer and maintainer",
+        tags: ["tool", "github"],
+    },
+    {
         id: "vcf-parity",
         name: "vcf-parity",
         description:
