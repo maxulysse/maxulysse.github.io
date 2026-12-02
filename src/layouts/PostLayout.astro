@@ -85,6 +85,31 @@ const editUrl = `${githubBaseUrl}/edit/main/${entry.filePath}`;
         height: auto;
     }
 
+    /* Markdown tables carry no Bootstrap class: match .table .table-sm. */
+    .card-body table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+        margin-bottom: 1rem;
+        border-collapse: collapse;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .card-body th,
+    .card-body td {
+        padding: 0.25rem 0.75rem;
+        border-bottom: var(--bs-border-width) solid var(--bs-border-color);
+        white-space: nowrap;
+    }
+
+    .card-body thead th {
+        border-bottom-width: 2px;
+    }
+
+    .card-body tbody tr:hover {
+        background-color: var(--bs-tertiary-bg);
+    }
+
     .tags a {
         margin-right: 0.5rem;
         margin-bottom: 0.5rem;
