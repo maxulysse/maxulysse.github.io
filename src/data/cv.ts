@@ -135,6 +135,10 @@ export const cvSections: CvSectionData[] = [
         title: "Associations",
         items: [
             {
+                date: "From 2018",
+                content: `Member of the <a href="https://bioconda.github.io/" target="_blank" rel="noopener noreferrer">Bioconda</a> team (Conda channel for bioinformatics software)`,
+            },
+            {
                 date: "From 2012",
                 content: `Contributor to <a href="https://bioinfo-fr.net/" target="_blank" rel="noopener noreferrer">Bioinfo-fr.net</a> (French-speaking blog on Bioinformatics)`,
             },
