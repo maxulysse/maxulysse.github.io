@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@orcid/bibtex-parse-js": "^0.0.25",
     "astro": "^7.4.13",
     "astro-expressive-code": "^0.44.4",
