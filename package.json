@@ -17,7 +17,7 @@
     "smoke": "bash scripts/smoke.sh"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
+    "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.6",
     "@orcid/bibtex-parse-js": "^0.0.25",
     "astro": "^7.4.13",
