@@ -31,18 +31,25 @@ const sectionDefs = [
         id: "research-outputs",
         label: "Articles",
         icon: "fa-solid fa-file-lines",
-        sourceSections: [
-            "articles",
-            "correspondences",
-            "preprints",
-            "chapters",
-        ],
+        sourceSections: ["articles", "correspondences", "chapters"],
+    },
+    {
+        id: "preprints",
+        label: "Preprints",
+        icon: "fa-solid fa-file-pen",
+        sourceSections: ["preprints"],
     },
     {
         id: "talks",
         label: "Talks",
         icon: "fa-solid fa-comments",
         sourceSections: ["talks"],
+    },
+    {
+        id: "trainings",
+        label: "Trainings",
+        icon: "fa-solid fa-chalkboard-user",
+        sourceSections: ["trainings"],
     },
     {
         id: "posters",
@@ -122,7 +129,7 @@ function buildVenue(tags: NormalizedTags): string {
     const details = [
         tags.volume && `vol. ${tags.volume}`,
         tags.number && `no. ${tags.number}`,
-        tags.pages && `pp. ${tags.pages}`,
+        tags.pages && `pp. ${tags.pages.replace("--", "–")}`,
     ].filter(Boolean);
 
     if (details.length > 0) {
