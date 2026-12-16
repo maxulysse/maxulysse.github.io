@@ -38,6 +38,7 @@
   },
   "overrides": {
     "yaml": "^2.8.3",
-    "minimatch": "^11.0.10"
+    "minimatch": "^11.0.10",
+    "css-what": "^8.1.0"
   }
 }
