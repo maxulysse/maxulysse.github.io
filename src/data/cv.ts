@@ -135,11 +135,15 @@ export const cvSections: CvSectionData[] = [
         title: "Associations",
         items: [
             {
+                date: "From 2024",
+                content: `Co-admin of <a href="https://bioinfo-fr.net/" target="_blank" rel="noopener noreferrer">Bioinfo-fr.net</a> (French-speaking blog on Bioinformatics)`,
+            },
+            {
                 date: "From 2018",
                 content: `Member of the <a href="https://bioconda.github.io/" target="_blank" rel="noopener noreferrer">Bioconda</a> team (Conda channel for bioinformatics software)`,
             },
             {
-                date: "From 2012",
+                date: "2012-2019",
                 content: `Contributor to <a href="https://bioinfo-fr.net/" target="_blank" rel="noopener noreferrer">Bioinfo-fr.net</a> (French-speaking blog on Bioinformatics)`,
             },
             {
@@ -166,6 +170,14 @@ export const cvSections: CvSectionData[] = [
         icon: "fa-solid fa-list",
         title: "Organization and Events",
         items: [
+            {
+                date: "2023-2025",
+                content: `Nextflow Summit (Logistical support)`,
+            },
+            {
+                date: "From 2018",
+                content: `nf-core/hackathon (Member of the organizing committee)`,
+            },
             {
                 date: "2015",
                 content: `Journées nationales de la Communauté Française des Docteurs (Webmaster, member of the organizing committee, and logistical support)`,
