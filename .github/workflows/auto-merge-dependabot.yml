@@ -20,7 +20,7 @@ jobs:
     steps:
       - name: Verify Dependabot PR
         id: verify
-        uses: Midnighter/verify-dependabot-pr@78b332efb96437b9bf2f54830d5830972d8dfd52 # v0.4.0
+        uses: Midnighter/verify-dependabot-pr@b41ed028469804392428de9d5230b3dc34df0878 # v0.5.0
 
   merge:
     permissions:
